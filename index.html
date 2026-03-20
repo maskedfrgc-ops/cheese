@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cheese Unblocked 🧀</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #1a1a1a, #0f0f0f);
+  color: white;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  width: 220px;
+  height: 100%;
+  background: rgba(255, 200, 0, 0.1);
+  backdrop-filter: blur(10px);
+  border-right: 2px solid rgba(255, 200, 0, 0.2);
+  padding: 20px;
+}
+
+.sidebar h1 {
+  color: #ffd84d;
+  text-align: center;
+}
+
+.sidebar a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  background: rgba(255, 200, 0, 0.2);
+}
+
+/* Main Content */
+.main {
+  margin-left: 240px;
+  padding: 20px;
+}
+
+/* Header */
+.header {
+  font-size: 28px;
+  font-weight: bold;
+  color: #ffd84d;
+  margin-bottom: 20px;
+}
+
+/* Game Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+/* Game Cards */
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  background: rgba(255, 200, 0, 0.15);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Game Frame */
+#gameFrame {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: none;
+  background: black;
+}
+
+/* Close Button */
+.closeBtn {
+  position: fixed;
+  top: 10px;
+  right: 20px;
+  font-size: 25px;
+  cursor: pointer;
+  display: none;
+}
+</style>
+
+</head>
+<body>
+
+<div class="sidebar">
+  <h1>🧀 Cheese</h1>
+  <a href="#">Home</a>
+  <a href="#">Popular</a>
+  <a href="#">New</a>
+  <a href="#">Settings</a>
+</div>
+
+<div class="main">
+  <div class="header">Unblocked Games</div>
+
+  <div class="grid">
+
+    <div class="card" onclick="loadGame('https://example.com')">
+      <img src="https://via.placeholder.com/200x120">
+      <p>Game 1</p>
+    </div>
+
+    <div class="card" onclick="loadGame('https://example.com')">
+      <img src="https://via.placeholder.com/200x120">
+      <p>Game 2</p>
+    </div>
+
+    <div class="card" onclick="loadGame('https://example.com')">
+      <img src="https://via.placeholder.com/200x120">
+      <p>Game 3</p>
+    </div>
+
+  </div>
+</div>
+
+<iframe id="gameFrame"></iframe>
+<div class="closeBtn" onclick="closeGame()">✖</div>
+
+<script>
+function loadGame(url) {
+  document.getElementById("gameFrame").style.display = "block";
+  document.getElementById("gameFrame").src = url;
+  document.querySelector(".closeBtn").style.display = "block";
+}
+
+function closeGame() {
+  document.getElementById("gameFrame").style.display = "none";
+  document.getElementById("gameFrame").src = "";
+  document.querySelector(".closeBtn").style.display = "none";
+}
+</script>
+
+</body>
+</html>
